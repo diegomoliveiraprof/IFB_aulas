@@ -141,7 +141,7 @@ Existem vários serviços de DHCP que podem ser instalados no Linux, dentre eles
 
     
 
-## 4. Cofigurando clientes
+## 4. Configurando clientes
 
 
 
