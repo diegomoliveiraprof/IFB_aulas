@@ -9,7 +9,7 @@ Reconhecer os elementos passivos de uma infraestrutura de cabeamento estruturado
 #### Etapa 1 — Reconhecimento da Infraestrutura Física
 
 1. Observe o rack/patch panel demonstrativo (ou as peças disponibilizadas na bancada) e identifique:
-   - As marcações impressas na capa externa do cabo UTP (categoria `caou ` ou `CAT.6`, tipo de condutor e metragem);
+   - As marcações impressas na capa externa do cabo UTP (categoria `CAT.5e ` ou `CAT.6`, tipo de condutor e metragem);
    - As três funções do **alicate de crimpar**: lâmina de corte, lâmina de decapagem e matriz de prensagem do conector RJ-45.   
 
 #### Etapa 2 — Preparação e Alinhamento dos Pares no Padrão T568B
