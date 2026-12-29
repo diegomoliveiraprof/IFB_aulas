@@ -1,4 +1,4 @@
-## Roteiro da Prática 01 (AP1) — Diagnóstico de Conectividade, Latência e Vazão
+## Roteiro da Prática 01 (Aula3) — Diagnóstico de Conectividade, Latência e Vazão
 
 ### **Objetivo**
 
